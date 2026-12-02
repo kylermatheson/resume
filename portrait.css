@@ -1,0 +1,2 @@
+.hero-aside{align-self:center}.portrait-frame{width:100%;aspect-ratio:4/5;overflow:hidden;background:#d8d0ca;margin-bottom:28px}.portrait-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.82)}
+@media(max-width:800px){.hero-aside{margin-top:60px}.portrait-frame{width:min(100%,290px)}.hero-note{margin-top:28px}}
