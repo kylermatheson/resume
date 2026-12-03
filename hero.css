@@ -1,1 +1,22 @@
 .hero-name{font-family:var(--serif);font-weight:400;letter-spacing:-.07em}
+
+.hero-skills .eyebrow {
+  margin: 0 0 8px;
+}
+
+.hero-skills .tag-row {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-skills li {
+  border: 1px solid var(--line);
+  padding: 4px 8px;
+  font: 11px/1.4 var(--mono);
+  color: var(--ink);
+}
+
+.hero-skills + .hero-actions {
+  margin-top: 24px;
+}
