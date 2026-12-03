@@ -4,6 +4,11 @@
   gap: clamp(10px, 2vw, 24px);
 }
 
+.away-gallery figure {
+  position: relative;
+  margin: 0;
+}
+
 .away-gallery img {
   display: block;
   width: 100%;
@@ -12,8 +17,19 @@
   object-fit: cover;
 }
 
-.away-gallery img:nth-child(n+4) {
+.away-gallery figure:nth-child(n+4) img {
   aspect-ratio: 3 / 4;
+}
+
+.away-gallery figcaption {
+  position: absolute;
+  inset-block-end: 10px;
+  inset-inline-start: 10px;
+  max-inline-size: calc(100% - 20px);
+  padding: 5px 9px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 12px/1.4 var(--mono);
 }
 
 @media (max-width: 560px) {
