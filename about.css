@@ -1,4 +1,26 @@
-.about-grid-single{grid-template-columns:1fr}.about-grid-single .skills{max-width:760px}
+.away-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 2vw, 24px);
+}
+
+.away-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.away-gallery img:nth-child(n+4) {
+  aspect-ratio: 3 / 4;
+}
+
+@media (max-width: 560px) {
+  .away-gallery {
+    grid-template-columns: 1fr;
+  }
+}
 .toolkit-carousel{position:relative;margin:0 0 76px;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0 24px}
 .toolkit-viewport{overflow:hidden}
 .toolkit-track{display:flex;transition:transform .7s cubic-bezier(.22,.61,.36,1);will-change:transform}
