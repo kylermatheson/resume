@@ -21,14 +21,3 @@
     grid-template-columns: 1fr;
   }
 }
-.toolkit-carousel{position:relative;margin:0 0 76px;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0 24px}
-.toolkit-viewport{overflow:hidden}
-.toolkit-track{display:flex;transition:transform .7s cubic-bezier(.22,.61,.36,1);will-change:transform}
-.toolkit-slide{flex:0 0 100%;min-height:190px;padding:0 42px 0 0;display:flex;flex-direction:column;justify-content:center}
-.toolkit-slide h3{font-size:clamp(1.8rem,3.5vw,3.3rem);line-height:1.05;letter-spacing:-.06em;margin:4px 0 22px;max-width:640px}
-.toolkit-slide .skill-list{max-width:760px}
-.toolkit-progress{display:flex;gap:7px;margin-top:22px}
-.toolkit-progress span{display:block;width:34px;height:3px;background:var(--line);transition:background .25s ease,width .25s ease}
-.toolkit-progress span.is-active{width:58px;background:var(--ink)}
-@media(max-width:800px){.toolkit-carousel{margin-bottom:50px}.toolkit-slide{min-height:220px;padding-right:0}.toolkit-slide h3{font-size:2.2rem}}
-@media(prefers-reduced-motion:reduce){.toolkit-track{transition:none}}
